@@ -1,21 +1,25 @@
 
 export enum UserRole {
-  TESTER = 'Tester',
-  DEVELOPER = 'Developer',
-  ADMIN = 'Admin'
+  TESTER = "Tester",
+  DEVELOPER = "Developer",
+  ADMIN = "Admin",
 }
 
 export enum BugPriority {
-  LOW = 'Low',
-  MEDIUM = 'Medium',
-  HIGH = 'High'
+  LOW = "Low",
+  MEDIUM = "Medium",
+  HIGH = "High",
 }
 
 export enum BugStatus {
-  OPEN = 'Open',
-  ASSIGNED = 'Assigned',
-  RESOLVED = 'Resolved'
+  OPEN = "Open",
+  ASSIGNED = "Assigned",
+  RESOLVED = "Resolved",
 }
+
+// =====================
+// Interfaces
+// =====================
 
 export interface User {
   id: number;
